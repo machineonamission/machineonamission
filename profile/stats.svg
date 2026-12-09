@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Machine on a Mission's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 480, Total Commits  (last year) : 1396, Total PRs: 38, Total Issues: 319, Contributed to (last year): 40</desc>
+        <desc id="descId">Total Stars Earned: 480, Total Commits  (last year) : 1419, Total PRs: 38, Total Issues: 319, Contributed to (last year): 40</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 64.8800228237104;
+        stroke-dashoffset: 64.82607466749963;
       }
     }
   
